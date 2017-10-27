@@ -3,7 +3,7 @@
 ### Notes about Firebase:
 
 * Firebase does not store arrays. It will accept them but will automatically convert them to objects, using the indices as key names.
-* Flattened structures are preferred due to the way queries work (you cannot query grandchildren). Give this a read: https://firebase.google.com/docs/database/web/structure-data.
+* Flattened structures are preferred due to the way queries work ~(you cannot query grandchildren)~ **Edit:** Apparently you can now. Give this a read: https://firebase.google.com/docs/database/web/structure-data.
 * Firebase stores users separately from the Realtime Database and fields are limited to those provided (name, email, and photo). Therefore, it is necessary to link their ID to a user in our own custom `users` collection.
 
 ### Recipes
